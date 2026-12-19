@@ -69,6 +69,8 @@
   }
   function display(data, stale=false) {
     const rows=data.releases, latest=rows[0]
+    el('installerRequest').hidden=!!latest
+    el('publishedRelease').hidden=!latest
     el('checked').textContent=(stale?'GitHub unavailable. Last checked ':'Checked on GitHub · ')+date(data.checked)
     el('versions').replaceChildren()
     el('history').hidden=!latest
@@ -76,11 +78,7 @@
     el('notes').hidden=!latest
     el('latestCount').textContent=latest?latest.downloads.toLocaleString():'—'
     el('allCount').textContent=rows.reduce((sum,x)=>sum+x.downloads,0).toLocaleString()
-    if(!latest) {
-      el('stableTitle').textContent='No public stable installer yet'
-      el('stableInfo').textContent='This page lists published Windows installers only. Private tests and prereleases are excluded.'
-      return
-    }
+    if(!latest) return
     el('stableTitle').textContent='Flashroom Booth '+latest.version
     el('stableInfo').textContent=date(latest.published)+' · Windows x64 · '+(latest.size/1048576).toFixed(1)+' MiB'
     el('downloadButton').href=latest.url
@@ -100,13 +98,7 @@
     } catch {}
     if (saved && !saved.public) saved=undefined
     try {display(await snapshot(read))}
-    catch {
-      if(saved)display(saved,true)
-      else {
-        el('stableTitle').textContent='Release information unavailable'
-        el('stableInfo').textContent='Please try again later. Download totals could not be verified.'
-      }
-    }
+    catch { if(saved) display(saved,true) }
   }
   update()
 })(globalThis)

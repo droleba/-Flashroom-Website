@@ -246,7 +246,7 @@
     {
       "id": "ask7",
       "title": "Where can I download the Windows app?",
-      "description": "The download section shows public stable Windows installers from GitHub Releases. A test build can appear in this tour before a public installer is available.",
+      "description": "To request the Windows installer, email Flashroom developer Abelord Balagtas at hello@abelordbalagtas.com.",
       "visible": true
     }
   ],

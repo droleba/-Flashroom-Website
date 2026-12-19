@@ -63,18 +63,27 @@
   <h2 id="downloadsHeading">Download Flashroom</h2>
   <div class="releaseGrid">
    <div class="release">
-    <h3 id="stableTitle" role="status">Checking stable releases…</h3>
-    <p id="stableInfo"></p>
-    <div class="releaseActions">
-     <a hidden id="downloadButton" class="btn primary">Download Windows installer</a>
-     <a hidden id="notes" class="textBtn">Release notes</a>
+    <div id="installerRequest">
+     <h3>Available by request</h3>
+     <p>To request the Windows installer, email Flashroom developer Abelord Balagtas.</p>
+     <div class="releaseActions">
+      <a class="textBtn" href="mailto:hello@abelordbalagtas.com?subject=Flashroom%20Windows%20installer%20request"><i data-icon="mail"></i>hello@abelordbalagtas.com</a>
+     </div>
     </div>
-    <dl class="stats">
-     <div><dt>Latest version downloads</dt><dd id="latestCount">—</dd></div>
-     <div><dt>All stable downloads</dt><dd id="allCount">—</dd></div>
-    </dl>
-    <p class="fine" id="checked"></p>
-    <details hidden id="history"><summary>Stable release history</summary><div id="versions"></div></details>
+    <div id="publishedRelease" hidden>
+     <h3 id="stableTitle" role="status"></h3>
+     <p id="stableInfo"></p>
+     <div class="releaseActions">
+      <a hidden id="downloadButton" class="btn primary">Download Windows installer</a>
+      <a hidden id="notes" class="textBtn">Release notes</a>
+     </div>
+     <dl class="stats">
+      <div><dt>Latest version downloads</dt><dd id="latestCount">—</dd></div>
+      <div><dt>All stable downloads</dt><dd id="allCount">—</dd></div>
+     </dl>
+     <p class="fine" id="checked"></p>
+     <details hidden id="history"><summary>Stable release history</summary><div id="versions"></div></details>
+    </div>
    </div>
    <div class="requirements">
     <h3>System requirements</h3>
