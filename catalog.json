@@ -1,0 +1,372 @@
+{
+  "settings": {
+    "title": "Your event,",
+    "accent": "in a flash.",
+    "description": "Set up a Windows photo booth for your event. Choose a layout, guide guests through each shot and share their photos by print or local QR code.",
+    "email": "hello@abelordbalagtas.com",
+    "demo": ""
+  },
+  "features": [
+    {
+      "id": "cap0",
+      "visible": true,
+      "group": "Capture",
+      "icon": "camera",
+      "title": "Studio photos",
+      "description": "Frame a portrait, a photo strip or a grid. Guests see the countdown and can tap a thumbnail to retake just that shot.",
+      "output": "A finished JPEG layout and optional individual photos.",
+      "guide": "session"
+    },
+    {
+      "id": "cap1",
+      "visible": true,
+      "group": "Capture",
+      "icon": "infinity",
+      "title": "GIFs & Boomerangs",
+      "description": "Capture a quick burst of poses or a clip that plays forward and back. Guests can try a new movement on every turn.",
+      "output": "A short looping digital animation.",
+      "guide": ""
+    },
+    {
+      "id": "cap2",
+      "visible": true,
+      "group": "Capture",
+      "icon": "video",
+      "title": "Video guestbook",
+      "description": "Give friends a quiet moment to record a toast, a story or a voice note. The operator can keep messages private for the host.",
+      "output": "Video or voice recordings saved for the host, with a compatible microphone.",
+      "guide": ""
+    },
+    {
+      "id": "cap3",
+      "visible": true,
+      "group": "Personalize",
+      "icon": "palette",
+      "title": "Custom layouts",
+      "description": "Match each print to the invitation with event colors, logos, names and dates. Choose a single portrait, strip, grid or custom design.",
+      "output": "A personalized digital layout, ready to print when printing is enabled.",
+      "guide": "templates"
+    },
+    {
+      "id": "cap4",
+      "visible": true,
+      "group": "Personalize",
+      "icon": "sparkles",
+      "title": "Filters & stickers",
+      "description": "Try different photo looks and, when enabled, decorate the final layout with stickers before saving.",
+      "output": "A finished design with the guest’s creative choices.",
+      "guide": ""
+    },
+    {
+      "id": "cap5",
+      "visible": true,
+      "group": "Personalize",
+      "icon": "monitor",
+      "title": "Branded guest screens",
+      "description": "Personalize the welcome screen, countdown and closing message. Choose a portrait or landscape display and guide guests with voice prompts.",
+      "output": "A consistent on-screen experience for the event.",
+      "guide": ""
+    },
+    {
+      "id": "cap6",
+      "visible": true,
+      "group": "Print & share",
+      "icon": "printer",
+      "title": "On-site prints",
+      "description": "Send finished layouts to a compatible Windows printer. The operator can set copy limits and monitor the print queue.",
+      "output": "A physical print in the agreed format, subject to the printer and supplies booked.",
+      "guide": ""
+    },
+    {
+      "id": "cap7",
+      "visible": true,
+      "group": "Print & share",
+      "icon": "qr-code",
+      "title": "QR downloads",
+      "description": "Guests scan a code and save the finished file on their phone. Local sharing works when both devices join the booth network.",
+      "output": "A digital copy on the guest’s phone when sharing is enabled.",
+      "guide": ""
+    },
+    {
+      "id": "cap8",
+      "visible": true,
+      "group": "Print & share",
+      "icon": "images",
+      "title": "Event gallery",
+      "description": "Keep saved sessions organized by event. The operator can review completed layouts and arrange a handoff after the event.",
+      "output": "A collection of saved photos and clips in the formats agreed with your operator.",
+      "guide": "output"
+    },
+    {
+      "id": "gear",
+      "visible": true,
+      "group": "Capture",
+      "icon": "camera",
+      "title": "Camera setup",
+      "description": "Select a detected camera and adjust the exposure settings its driver reports as writable.",
+      "output": "A checked source for the event. Run a test shot before opening.",
+      "guide": "tour"
+    },
+    {
+      "id": "orient",
+      "visible": true,
+      "group": "Personalize",
+      "icon": "layout-grid",
+      "title": "Portrait & mirror booths",
+      "description": "Set live view rotation independently from the saved photo. Check a real print after mounting the camera.",
+      "output": "Framing for a horizontal or upright booth.",
+      "guide": ""
+    },
+    {
+      "id": "monitor",
+      "visible": true,
+      "group": "Print & share",
+      "icon": "monitor",
+      "title": "Operator dashboard",
+      "description": "Follow event activity and see camera, printer and storage status in one place.",
+      "output": "A live overview for the booth operator.",
+      "guide": "tour"
+    }
+  ],
+  "screens": [
+    {
+      "id": "screen0",
+      "title": "Capture Studio",
+      "image": "media/studio.webp",
+      "description": "Preview the demo camera, set a countdown and choose a photo layout.",
+      "visible": true
+    },
+    {
+      "id": "screen1",
+      "title": "Device settings",
+      "image": "media/settings.webp",
+      "description": "Select a camera and printer. Enable webcams only when using a Windows video device or the demo camera.",
+      "visible": true
+    },
+    {
+      "id": "screen2",
+      "title": "Layout Designer",
+      "image": "media/designer.webp",
+      "description": "Edit a template with photo slots and text in the dark theme.",
+      "visible": true
+    },
+    {
+      "id": "screen3",
+      "title": "Guest Experience",
+      "image": "media/strip.webp",
+      "description": "Offer a three-shot strip and choose the default photo filter.",
+      "visible": true
+    },
+    {
+      "id": "screen4",
+      "title": "Event launch",
+      "image": "media/launchpad.webp",
+      "description": "Review the layout and launch checks before opening the booth.",
+      "visible": true
+    },
+    {
+      "id": "screen5",
+      "title": "Welcome screen",
+      "image": "media/welcome.webp",
+      "description": "A guest sees the rehearsal name, language control and start button.",
+      "visible": true
+    },
+    {
+      "id": "screen6",
+      "title": "Photo countdown",
+      "image": "media/capture.webp",
+      "description": "The first thumbnail stays visible while the next photo counts down.",
+      "visible": true
+    },
+    {
+      "id": "screen7",
+      "title": "Final review",
+      "image": "media/review.webp",
+      "description": "Tap an individual shot to retake it or save the whole strip.",
+      "visible": true
+    },
+    {
+      "id": "screen8",
+      "title": "Gallery",
+      "image": "media/gallery.webp",
+      "description": "Browse saved sessions for the current event.",
+      "visible": true
+    },
+    {
+      "id": "screen9",
+      "title": "Event monitor",
+      "image": "media/monitor.webp",
+      "description": "See session counts, camera status, printer availability and storage.",
+      "visible": true
+    }
+  ],
+  "faq": [
+    {
+      "id": "ask0",
+      "visible": true,
+      "title": "What do we receive after the event?",
+      "description": "Your operator can provide saved photo layouts, individual photos and recorded clips. Confirm the file types, delivery method, timing and print quantities in your event brief."
+    },
+    {
+      "id": "ask1",
+      "visible": true,
+      "title": "Does the booth need internet access?",
+      "description": "Capture and printing can run offline. Local QR pickup needs a shared local network. Hosted delivery and Google Drive guide videos need internet access."
+    },
+    {
+      "id": "ask2",
+      "visible": true,
+      "title": "Can we use our own branding?",
+      "description": "Yes. Share your invitation, logo, colors and event date with the operator. Ask to review a sample layout before the event."
+    },
+    {
+      "id": "ask3",
+      "visible": true,
+      "title": "Can guests retake a photo?",
+      "description": "When retakes are enabled, tap a completed thumbnail during the countdown or choose a shot in the final review. Your operator can set a retake limit."
+    },
+    {
+      "id": "ask4",
+      "visible": true,
+      "title": "What equipment do operators need?",
+      "description": "Use a Windows x64 PC with a compatible camera. A touch display, microphone, lighting and printer depend on the experience. The software does not include hardware. Test the complete setup before your event."
+    },
+    {
+      "id": "ask5",
+      "visible": true,
+      "title": "Can Flashroom run on a mirror booth?",
+      "description": "Flashroom supports a portrait guest screen, camera rotation and a mirrored live preview. Check touch alignment, lighting and the printed orientation on the actual hardware."
+    },
+    {
+      "id": "ask6",
+      "title": "Which cameras can I use?",
+      "description": "The Nikon D5600 has a native Windows WPD path. Other compatible Canon, Nikon and Sony bodies use direct USB. A driver listing does not guarantee support for your firmware. Test live view, capture, recovery and the final print with your own hardware.",
+      "visible": true
+    },
+    {
+      "id": "ask7",
+      "title": "Where can I download the Windows app?",
+      "description": "The download section shows public stable Windows installers from GitHub Releases. A test build can appear in this tour before a public installer is available.",
+      "visible": true
+    }
+  ],
+  "guides": [
+    {
+      "id": "session",
+      "group": "Clients",
+      "visible": true,
+      "title": "From welcome to saved strip",
+      "description": "Watch a three-photo session from the guest screen to the finished strip.",
+      "image": "media/capture.webp",
+      "duration": 38,
+      "drive": "",
+      "local": "media/session.mp4",
+      "steps": [
+        [
+          0,
+          "Welcome",
+          "Tap to start the rehearsal."
+        ],
+        [
+          3,
+          "Countdown",
+          "Each sample photo fills a thumbnail."
+        ],
+        [
+          28,
+          "Review",
+          "Check the layout and the three retake buttons."
+        ],
+        [
+          32,
+          "Save photos",
+          "Save the strip and return to the welcome screen."
+        ]
+      ]
+    },
+    {
+      "id": "output",
+      "group": "Clients",
+      "visible": true,
+      "title": "Find the finished photo",
+      "description": "See how an operator opens a saved layout in Gallery. No print job is sent.",
+      "image": "media/output.webp",
+      "duration": 10,
+      "drive": "",
+      "local": "media/output.mp4",
+      "steps": [
+        [
+          0,
+          "Open Gallery",
+          "Select the session count in Capture Studio."
+        ],
+        [
+          4,
+          "View the strip",
+          "Open the saved layout, then choose Done and return to Booth."
+        ]
+      ]
+    },
+    {
+      "id": "tour",
+      "group": "Operators",
+      "visible": true,
+      "title": "Choose a camera and check status",
+      "description": "Tour Capture Studio, Device settings, DSLR controls and the event monitor. No tethered camera is connected.",
+      "image": "media/studio.webp",
+      "duration": 18,
+      "drive": "",
+      "local": "media/tour.mp4",
+      "steps": [
+        [
+          0,
+          "Capture Studio",
+          "Start with the event and demo preview."
+        ],
+        [
+          3,
+          "Device settings",
+          "Inspect the selected source and Enable webcams setting."
+        ],
+        [
+          9,
+          "DSLR controls",
+          "The camera panel explains when exposure controls are available."
+        ],
+        [
+          14,
+          "Event monitor",
+          "Check sessions, storage and connected equipment."
+        ]
+      ]
+    },
+    {
+      "id": "templates",
+      "group": "Operators",
+      "visible": true,
+      "title": "Set up a photo strip",
+      "description": "Limit the guest choices to one layout and prepare a rehearsal.",
+      "image": "media/strip.webp",
+      "duration": 15,
+      "drive": "",
+      "local": "media/templates.mp4",
+      "steps": [
+        [
+          0,
+          "Guest Experience",
+          "Open the event’s guest options."
+        ],
+        [
+          5,
+          "Strip only",
+          "Choose the strip preset and save guest settings."
+        ],
+        [
+          11,
+          "Rehearsal",
+          "Launch the booth with the sample camera."
+        ]
+      ]
+    }
+  ]
+}

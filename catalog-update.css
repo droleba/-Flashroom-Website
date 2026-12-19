@@ -1,0 +1,73 @@
+.intro{font-size:1.03rem;line-height:1.6;color:var(--muted);margin-top:12px;max-width:65ch}
+#screenshots .tour{align-items:center}
+#shotTabs{gap:2px}
+#shotTabs button{padding:9px 17px;font-size:1.03rem}
+#shotTabs p{font-size:.91rem}
+#screen{aspect-ratio:1359/899}
+#screen img{max-height:none}
+#screen span,.poster span{color:#5426c4}
+#modalBody video,.poster{aspect-ratio:1360/900}
+.poster img{object-fit:contain}
+#modalBody video{max-height:66dvh}
+.releaseGrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,74px);align-items:start;margin-top:32px}
+.release{background:white;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,38px)}
+.releaseGrid h3{margin-top:0;font-size:clamp(1.25rem,2.1vw,1.6rem);line-height:1.22}
+.releaseGrid p,.releaseGrid ul{color:var(--muted);margin-top:12px;line-height:1.65}
+.releaseGrid ul{padding-left:1.1em}
+.releaseGrid li+li{margin-top:.56rem}
+.releaseGrid li::marker{color:var(--violet)}
+.releaseActions{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.releaseActions a{margin-top:22px}
+.stats{border-block:1px solid var(--line);padding:18px 0;margin:22px 0 14px;display:flex;gap:26px;font-size:.88rem;font-weight:550}
+.stats div{flex:1;display:flex;flex-direction:column-reverse;justify-content:flex-end;line-height:1.3}
+.stats dd{font-size:1.8rem;color:var(--violet);font-weight:690;margin:0 0 6px;font-variant-numeric:tabular-nums}
+#versions{display:grid;gap:14px;color:var(--violet)}
+#versions a{text-decoration:underline;text-underline-offset:4px}
+#faq{background:transparent}
+.releaseGrid summary{font-size:1.03rem}
+#download{scroll-margin-top:12px}
+#downloadButton{white-space:normal;text-align:center}
+@media(max-width:1170px){.head nav{gap:16px}.actions{gap:12px}}
+@media(max-width:970px){
+ .releaseGrid{grid-template-columns:1fr}
+ #screenshots .tour{grid-template-columns:1fr;gap:18px}
+ #screen{grid-row:1;width:100%;max-width:100%;justify-self:center}
+ #shotTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ #shotTabs button{padding:13px 14px}
+ #shotTabs p{display:none}
+}
+@media(max-width:620px){
+ #screenshots .tour{grid-template-columns:minmax(0,1fr);margin-top:20px}
+ #shotTabs button{font-size:.89rem;padding:11px 8px;min-height:46px}
+ .releaseGrid{gap:30px;margin-top:20px}
+ .intro{font-size:.97rem}
+ .stats{gap:13px}
+ .actions .btn{min-height:40px}
+ .release{padding:19px}
+ .tour .outline{margin-left:0}
+}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--ink:#f6f3ff;--muted:#c5c1d6;--line:#403a51;--soft:#1c192d;--violet:#b8a3ff;--shade:#30294b;background:#13111d}
+ .hero{background:radial-gradient(ellipse at 83% 71%,#432a76 0,transparent 55%),linear-gradient(105deg,#191625,#221838)}
+ .top,#nav.show,dialog,#modalBody,.skip:focus,.release,.card,#shotTabs button[aria-pressed=true],.search,input,textarea,select,.tabs{background-color:#241f34;color:var(--ink);border-color:var(--line)}
+ .top{border-bottom:1px solid var(--line)}
+ .hero h1 em,.eyebrow,.kicker,.faqGrid a,.textBtn,#shotTabs button[aria-pressed=true]{color:var(--violet)}
+ .pitch p,.card p,.intro,.fine,.tour p,.search input::placeholder{color:var(--muted)}
+ .btn.primary,.tabs button[aria-pressed=true],.end{background:#6639dc;color:#fff}
+ .btn.dark,.end .btn{background:#f4f1ff;color:#201534}
+ .btn.outline,.round,.slideControl .round{border-color:#655d7c;color:var(--ink);background:#302944}
+ .round:hover,.btn.outline:hover,.slideControl .round:hover{border-color:#bda7ff;background:#43385e}
+ .prints,.count{color:#191626}
+ .tile{background:#403265;color:#d6c6ff}
+ .tabs button[aria-pressed=false],.card .output,summary,.copy{color:var(--ink)}
+ .tabs button[aria-pressed=false]:hover{color:var(--violet)}
+ input,textarea,select,.search,.check{border-color:#5f5674}
+ .check{background:#29233d}
+}
+/* Leave room for the expanded FAQ icon when it rotates. */
+details summary svg{margin-inline-end:6px}
+#download details summary::after{content:"+";flex:none;color:var(--violet);font-size:1.4rem}
+#download details[open] summary::after{content:"−"}
+@media(max-width:970px) and (prefers-color-scheme:dark){
+ #shotTabs button[aria-pressed=true]{background:#5833c4;color:white}
+}

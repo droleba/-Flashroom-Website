@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-host="pages">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashroom | Windows photo booth software by Abelord Balagtas</title>
+<meta name="description" content="Explore Flashroom for Windows. See the guest experience, personalized layouts, instant prints, QR downloads, and step-by-step client and operator guides.">
+<link rel="icon" href="media/logo.svg"><link rel="preload" href="media/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="catalog-update.css">
+<script defer src="releases.js"></script>
+<script defer src="icons.js"></script><script defer src="shared.js"></script><script defer src="catalog.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap head">
+<a class="brand" href="./"><img src="media/logo.svg" width="39" height="39" alt="">Flashroom</a>
+<nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#guides">Video guides</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
+<div class="actions"><button class="btn dark" data-plan>Plan your event</button>
+<button type="button" class="round mobile" id="hamb" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><i data-icon="menu"></i></button></div>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap heroIn">
+<div class="pitch">
+<div class="eyebrow"><i data-icon="windows"></i>Windows photo booth software</div>
+<h1><span id="headline">Your event,</span><br><em id="accent">in a flash.</em></h1>
+<p id="description">Set up a Windows photo booth for your event. Choose a layout, guide guests through each shot and share their photos by print or local QR code.</p>
+<div class="ctas"><a class="btn primary" href="#features"><i data-icon="layout-grid"></i>Explore features</a>
+<button class="btn outline" data-demo><i data-icon="play"></i>Watch demo</button></div>
+</div>
+<div class="collage" aria-label="Sample Flashroom party prints" role="group">
+<div class="prints">
+<div class="film" aria-hidden="true"><div class="photo q0"></div><div class="photo q1"></div><div class="photo q2"></div><div class="stripBrand"><i data-icon="aperture"></i> Flashroom</div></div>
+<div class="instant"><div class="tape"></div><div class="photo sample" id="front" role="img" aria-label="Three friends posing at a party"></div><div class="caption"><span id="caption">Best night ever!</span>
+<svg viewBox="0 0 60 54" aria-hidden="true" class="scribble"><path d="M28 47C-4 28 2 0 15 7C24 10 25 22 26 26C33 3 57 -1 54 12C52 26 39 37 28 47L22 48"/></svg></div></div>
+<svg class="rays" viewBox="0 0 78 80" aria-hidden="true"><path d="M12 57L39 61M20 19L48 40M62 6L65 32"/></svg>
+<svg class="smile" viewBox="0 0 120 120" aria-hidden="true"><path id="seal"></path><g stroke="#201535" stroke-linecap="round" fill="none"><path d="M32 62C37 92 79 99 89 63M28 63L37 60M84 60L94 64" stroke-width="4"/><path stroke-width="6" d="M49 39v12M71 39v12"/></g></svg>
+<svg class="glints" viewBox="0 0 85 86" aria-hidden="true"><path d="M29 2Q30 30 56 34Q31 37 29 66Q26 37 2 34Q26 31 29 2Z" /><path d="M65 41Q66 60 82 62Q66 64 65 83Q64 64 48 62Q64 59 65 41Z" /></svg>
+</div>
+<div class="slideControl"><button class="round" data-shift="-1" aria-label="Previous print"><i data-icon="chevron-left"></i></button><span id="slideCount" aria-live="polite">01 / 05</span><button class="round" data-shift="1" aria-label="Next print"><i data-icon="chevron-right"></i></button></div>
+</div>
+</div></section>
+<div class="ribbon"><div class="wrap formats">
+<span><i data-icon="camera"></i>Photos</span><b></b><span><i data-icon="film"></i>GIFs</span><b></b><span><i data-icon="infinity"></i>Boomerangs</span><b></b><span><i data-icon="video"></i>Video guestbook</span><b></b><span><i data-icon="printer"></i>Instant prints</span><b></b><span><i data-icon="qr-code"></i>QR sharing</span>
+</div></div>
+<div id="status" role="status"></div>
+<section id="features" class="section wrap">
+<div class="kicker"><i data-icon="sparkles"></i>Feature catalog</div>
+<div class="line"><h2>What’s in the booth?</h2><div class="tabs" id="categories" aria-label="Feature categories"></div></div>
+<div class="cards" id="cards"></div>
+<div class="inlinePlan"><span>Choose your favorites to include them in your event brief.</span><button class="btn dark" data-plan><i data-icon="calendar-days"></i>Plan your event <span class="count" hidden></span></button></div>
+</section>
+<section id="screenshots" class="section soft">
+<div class="wrap"><div class="kicker"><i data-icon="images"></i>App screenshots</div><h2>Inside Flashroom</h2><p class="intro">Flashroom Booth 0.42.22 · LAN test build. Select a screen to explore it, then tap the image to enlarge.</p>
+<div class="tour"><div><div id="shotTabs"></div><button data-demo class="btn outline"><i data-icon="play"></i>Watch demo</button></div><button id="screen" aria-label="Enlarge screenshot"><img id="shot" alt=""><span><i data-icon="zoom-in"></i></span></button></div></div>
+</section>
+<section id="guides" class="section wrap">
+<div class="kicker"><i data-icon="monitor-play"></i>Learn Flashroom</div><div class="line"><h2>Video guides</h2><div class="tabs" id="audience" aria-label="Guide audience"></div></div>
+<p class="intro">Recorded in Flashroom 0.42.22 with the built-in demo camera. These silent guides use sample photos and include chapter descriptions.</p><div class="guidetools"><p id="guideInfo"></p><label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="Search guides" aria-label="Search guides"></label></div>
+<div id="videos" class="videos"></div>
+</section>
+<section class="section soft" id="download" aria-labelledby="downloadsHeading">
+ <div class="wrap">
+  <div class="kicker"><i data-icon="windows"></i>Windows x64</div>
+  <h2 id="downloadsHeading">Download Flashroom</h2>
+  <div class="releaseGrid">
+   <div class="release">
+    <h3 id="stableTitle" role="status">Checking stable releases…</h3>
+    <p id="stableInfo"></p>
+    <div class="releaseActions">
+     <a hidden id="downloadButton" class="btn primary">Download Windows installer</a>
+     <a hidden id="notes" class="textBtn">Release notes</a>
+    </div>
+    <dl class="stats">
+     <div><dt>Latest version downloads</dt><dd id="latestCount">—</dd></div>
+     <div><dt>All stable downloads</dt><dd id="allCount">—</dd></div>
+    </dl>
+    <p class="fine" id="checked"></p>
+    <details hidden id="history"><summary>Stable release history</summary><div id="versions"></div></details>
+   </div>
+   <div class="requirements">
+    <h3>System requirements</h3>
+    <ul>
+     <li>Windows 11 x64 recommended. Setup requires Windows 10 build 19041 or later on x64.</li>
+     <li>.NET Framework 4.8 or later in the 4.x family for USB camera helpers.</li>
+     <li>Keep at least 2 GB free on the profile and photo drives for launch checks. Allow more space for event media.</li>
+     <li>Use a compatible camera, a Windows printer driver for printing and a trusted local network for QR pickup.</li>
+    </ul>
+    <details><summary>What changed in the 0.42.22 test build?</summary>
+     <p>Capture Studio keeps final review inside the preview. On the guest screen, thumbnails fill their frames and support individual retakes. The welcome screen uses a globe for languages and a padlock for exit access.</p>
+    </details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="faq" class="section soft"><div class="wrap faqGrid"><div><div class="kicker"><i data-icon="help-circle"></i>FAQ</div><h2>Good to know</h2><p>Have a question about your setup?</p><a id="email"></a></div><div id="questions"></div></div></section>
+<section class="end"><div class="wrap"><h2>What’s your <em>occasion?</em></h2><button class="btn" data-plan>Plan your event</button></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="./"><img src="media/logo.svg" alt="" width="32" height="32">Flashroom</a><span>Flashroom Booth · Developed by Abelord Balagtas</span><a href="#download">Downloads</a><a href="#guides">Video guides</a><button id="privacy">Privacy</button></div></footer>
+<dialog id="modal" aria-labelledby="modalTitle"><div id="modalBody"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Enable JavaScript to view the interactive catalog and guides.</noscript>
+</body></html>
